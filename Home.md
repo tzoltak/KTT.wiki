@@ -17,7 +17,9 @@ W efekcie wykonania powyższego kodu dane wczytane z pliku zostały przypisane d
 
 # Funkcje pakietu
 
-Więcej o sposobie użycia każdej z wymienionych poniżej funkcji można dowiedzieć się
+Więcej o sposobie użycia każdej z wymienionych poniżej funkcji można dowiedzieć się poprzez zapoznanie się z jej dokumentacją. Aby to zrobić wywołaj w konsoli polecenie:
+
+    ?nazwa_funkcji_którą_chcę_bliżej_poznać
 
 ## Funkcja służąca generowaniu raportu z analizy
 
