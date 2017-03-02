@@ -2,7 +2,7 @@
 
 ## Wczytywanie danych
 
-Wczytać danych do programu R najprościej jest przy użyciu funkcji import(). Funkcja postara się sama zgadnąć format pliku na podstawie rozszerzenia (i ew. jego struktury) i wczytać je w odpowiedni sposób. Wspierane formaty plików obejmują w szczególności pliki tekstowe (CSV, z różnymi wariantami użytego separatora pól), arkusze kalkulacyjne MS Excel, pliki programu SPSS i pliki programu Stata.
+Wczytać dane do programu R najprościej jest przy użyciu funkcji import(). Funkcja postara się sama zgadnąć format pliku na podstawie rozszerzenia (i ew. jego struktury) i wczytać je w odpowiedni sposób. Wspierane formaty plików obejmują w szczególności pliki tekstowe (CSV, z różnymi wariantami użytego separatora pól), arkusze kalkulacyjne MS Excel, pliki programu SPSS i pliki programu Stata.
 
     mojeDane = import('nazwa pliku.rozszerzenie')
 
