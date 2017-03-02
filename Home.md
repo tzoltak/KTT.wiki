@@ -44,7 +44,7 @@ Więcej o sposobie użycia każdej z wymienionych poniżej funkcji można dowied
 
 ## Funkcje specjalizowane
 
-Funkcje te wykorzystywane są do obliczenia statystyk, zwracanych przez wymienione wyżej funkcje - w szczególności przez parametry_zadan().
+Funkcje te wykorzystywane są do obliczenia statystyk, zwracanych przez wymienione wyżej funkcje - w szczególności przez `parametry_zadan()`.
 
 * **alfa_c()** - szacowanie współczynnika rzetelności alfa Cronbacha
 * **alfa_fr()** - szacowanie współczynnika rzetelności alfa Feldt-Raju
